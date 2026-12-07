@@ -376,7 +376,7 @@ void main()
         vcolor = hsv2rgb(rgb2hsv(vcolor) * (1.0 + factors[1]*dtd*sn2*2.0*vec3(0.01, -0.1, -0.1)));
     }
 
-    // if(false)
+    // if(false):
     // if(doDetailedTerrain)
     {
         vec2 s = highFreqTerrain(position.xz);
